@@ -2,7 +2,20 @@
 * **Keep it simple & Don't repeat yourself**: Load testing is complicated. Try to keep your scripts as simple and readable as possible. Your load test is another piece of code you will have to maintain.
 * **Model Different User Types**: Your service will be used by different types of users. To reflect this in your load test try to categorize your Gatling sessions (=users) accordingly. Consider modeling user types based on their level of activity: e.g. 10% very active users, 60% medium active users, and 30% hardly active users. This categorization can drive min/max pause times, number of repetitions if certain calls, or enable/disable certain parts of your script.
 * **Randomize Behavior**: No two users of a service will behave in exactly the same way. Consider adding some randomization to min/max sleep times, the number of repetitions of certain calls, and in the payload users are sending.
-* **Debugging**: Consider attaching a debugger to your load test script to troubleshoot issues. Compared to adding log output or running tests remotely this can provide much quicker and more accurate feedback.
+* **Debugging**: Consider attaching a debugger to your load test script to troubleshoot issues. Compared to adding log output or running tests remotely this can provide much quicker and more accurate feedback. To setup debugging, add the following `<jvmArg>` to the `<configuration><jvmArgs>..</jvmArgs></configuration>` section of the `io.gatling:gatling-maven-plugin` plugin as described in the [README.md](). Once you made this change in your `pom.xml` and start a test locally, you will be able to attach a remote debugger to port 7000 and step through your script as it is generating load.
+
+```xml
+<build>
+  <plugins>
+    <plugin>
+      <groupId>io.gatling</groupId>
+      <artifactId>gatling-maven-plugin</artifactId>
+      ...
+      <configuration>
+        <jvmArgs>
+          <jvmArg>-Xrunjdwp:transport=dt_socket,server=y,suspend=y,address=7000</jvmArg>
+        </jvmArgs>
+```
 
 # Logging
 * While you are developing and troubleshooting your load test script, consider a combination of debug messages and actual local debugging. If you leave the logging statements in your script, consider their impact on CPU utilization and disk space. Minimize logging for large scale tests to the absolute minimum.
