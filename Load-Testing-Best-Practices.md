@@ -1,5 +1,5 @@
 # Writing Load Test Scripts
-* **Keep it simple & Don't repeat yourself**: Load testing is complicated. Try to keep your scripts as simple and readable as possible. Your load test is another piece of code you will have to maintain.**
+* **Keep it simple & Don't repeat yourself**: Load testing is complicated. Try to keep your scripts as simple and readable as possible. Your load test is another piece of code you will have to maintain.
 * **Model Different User Types**: Your service will be used by different types of users. To reflect this in your load test try to categorize your Gatling sessions (=users) accordingly. Consider modeling user types based on their level of activity: e.g. 10% very active users, 60% medium active users, and 30% hardly active users. This categorization can drive min/max pause times, number of repetitions if certain calls, or enable/disable certain parts of your script.
 * **Randomize Behavior**: No two users of a service will behave in exactly the same way. Consider adding some randomization to min/max sleep times, the number of repetitions of certain calls, and in the payload users are sending.
 * **Debugging**: Consider attaching a debugger to your load test script to troubleshoot issues. Compared to adding log output or running tests remotely this can provide much quicker and more accurate feedback.
