@@ -1,7 +1,19 @@
 # To be released
-1.0.7
+1.0.12
+* Updated AWS SDK version to 1.11.104 and SSHJ version to 0.20.0
 
 # Released
+1.0.11 (March 13, 2017)
+* https://github.com/electronicarts/gatling-aws-maven-plugin/pull/27
+
+1.0.8 (Dec 28, 2016)
+* https://github.com/electronicarts/gatling-aws-maven-plugin/pull/22
+* https://github.com/electronicarts/gatling-aws-maven-plugin/pull/17
+* https://github.com/electronicarts/gatling-aws-maven-plugin/pull/18
+
+1.0.7 (Nov 10, 2016)
+* TODO list changes
+
 1.0.6 (June 17, 2016) 
 * Make AWS EC2 endpoint configurable via new `ec2.end.point` parameter
 * Updated Gatling to 2.2.0, AWS SDK 1.11.8, SSHJ 0.16.0
