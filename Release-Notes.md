@@ -1,8 +1,10 @@
 # To be released
-1.0.12
-* Updated AWS SDK version to 1.11.104 and SSHJ version to 0.20.0
 
 # Released
+1.0.12 (March 14, 2017)
+* https://github.com/electronicarts/gatling-aws-maven-plugin/pull/28
+* Updated AWS SDK version to 1.11.104 and SSHJ version to 0.20.0
+
 1.0.11 (March 13, 2017)
 * https://github.com/electronicarts/gatling-aws-maven-plugin/pull/27
 
