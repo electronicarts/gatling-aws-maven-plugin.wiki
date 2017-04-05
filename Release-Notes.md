@@ -1,4 +1,6 @@
 # To be released
+1.0.13 (April ?, 2017)
+* https://github.com/electronicarts/gatling-aws-maven-plugin/pull/30
 
 # Released
 1.0.12 (March 14, 2017)
