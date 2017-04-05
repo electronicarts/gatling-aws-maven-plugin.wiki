@@ -1,6 +1,6 @@
 # To be released
 1.0.13 (April ?, 2017)
-* https://github.com/electronicarts/gatling-aws-maven-plugin/pull/30
+* Adds a flag prefer.private.ip.hostnames to choose to prefer private IP address over public DNS names (https://github.com/electronicarts/gatling-aws-maven-plugin/pull/30)
 
 # Released
 1.0.12 (March 14, 2017)
