@@ -1,8 +1,14 @@
 # To be released
-1.0.13 (April ?, 2017)
-* Added flag `prefer.private.ip.hostnames` to choose to prefer private IP address over public DNS names (https://github.com/electronicarts/gatling-aws-maven-plugin/pull/30)
 
 # Released
+1.0.14 (Aug 8, 2017)
+* Increased minimum Java version to 1.8
+* Performance improvement - upload all dependencies in a single SCP/SSH connection instead of one connection per file
+* Updated dependencies (AWS SDK 1.11.176, SSHJ 0.21.1, Gatling 2.2.5)
+
+1.0.13 (Aug 8, 2017)
+* Added flag `prefer.private.ip.hostnames` to choose to prefer private IP address over public DNS names (https://github.com/electronicarts/gatling-aws-maven-plugin/pull/30)
+
 1.0.12 (March 14, 2017)
 * https://github.com/electronicarts/gatling-aws-maven-plugin/pull/28
 * Updated AWS SDK version to 1.11.104 and SSHJ version to 0.20.0
