@@ -1,7 +1,7 @@
 # To be released
 
 # Released
-1.0.14 (Aug 8, 2017)
+1.0.14 (Aug 13, 2017)
 * Increased minimum Java version to 1.8
 * Performance improvement - upload all dependencies in a single SCP/SSH connection instead of one connection per file
 * Updated dependencies (AWS SDK 1.11.176, SSHJ 0.21.1, Gatling 2.2.5)
